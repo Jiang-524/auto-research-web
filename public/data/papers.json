@@ -1,27 +1,720 @@
 {
-  "generatedAt": "2026-12-06T20:34:59.473889+00:00",
+  "generatedAt": "2026-12-07T08:19:36.432538+00:00",
   "source": "arXiv API",
   "papers": [
     {
-      "id": "arxiv-2612-06308v1-e8a2d7262c",
-      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "id": "arxiv-2612-07985v1-fc8812bd5c",
+      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
       "authors": [
-        "Ziyao Shangguan",
-        "Ann Song",
-        "Tesca Fitzgerald"
+        "Dingxi Zhang",
+        "Alexey Gavryushin",
+        "Bernt Schiele",
+        "Marc Pollefeys",
+        "Haofei Xu"
       ],
       "year": 2026,
       "venue": "arXiv",
-      "publishedAt": "2026-12-03T18:59:09Z",
-      "fetchedAt": "2026-12-06T20:34:49.822715+00:00",
+      "publishedAt": "2026-12-04T18:59:58Z",
+      "fetchedAt": "2026-12-07T08:19:16.799088+00:00",
+      "topics": [
+        "benchmark",
+        "diffusion",
+        "reinforcement learning",
+        "robot manipulation",
+        "sim-to-real"
+      ],
+      "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate...",
+      "url": "http://arxiv.org/abs/2612.07985v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.07985v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-07941v1-bb264eb570",
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "authors": [
+        "Dongwon Kim",
+        "Yeho Gwon",
+        "Gawon Seo",
+        "Ying Wang",
+        "Gaoyue Zhou",
+        "Jeany Son",
+        "Suha Kwak"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T18:41:07Z",
+      "fetchedAt": "2026-12-07T08:19:26.824834+00:00",
       "topics": [
         "VLA",
         "foundation models",
         "reinforcement learning"
       ],
-      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored.",
-      "url": "http://arxiv.org/abs/2612.06308v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.06308v1",
+      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics.",
+      "url": "http://arxiv.org/abs/2612.07941v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.07941v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-07906v1-3958bdb440",
+      "title": "TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation",
+      "authors": [
+        "Ziheng Xu",
+        "Huaidong Zhang"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T18:10:48Z",
+      "fetchedAt": "2026-12-07T08:19:16.799252+00:00",
+      "topics": [
+        "VLA",
+        "foundation models",
+        "robot manipulation"
+      ],
+      "summary": "Long-horizon robotic manipulation requires consistent event intent across action chunks and control that responds to changes in execution tempo. Semantic events and action chunks operate at different timescales: one event can span multiple chunks, while the response to recent commands varies with interaction state.",
+      "url": "http://arxiv.org/abs/2612.07906v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.07906v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-07734v1-7c6186bb70",
+      "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+      "authors": [
+        "Bo Zhan",
+        "Junhao Tan",
+        "Rouru Ruan",
+        "Heshuai Li",
+        "Dongxu Zhou",
+        "Liang Zhang",
+        "Zhijun Yang",
+        "Wenhai Hu"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T16:10:25Z",
+      "fetchedAt": "2026-12-07T08:19:26.825107+00:00",
+      "topics": [
+        "VLA",
+        "foundation models",
+        "reinforcement learning",
+        "robot manipulation"
+      ],
+      "summary": "Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer. In industrial workcells, however, an upstream scheduler already specifies the task, so this grounding is redundant and the controller only needs to map visual and proprioceptive observations to actions.",
+      "url": "http://arxiv.org/abs/2612.07734v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.07734v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-07728v1-f863038ab0",
+      "title": "A Unified Approach to Risk-constrained Reinforcement Learning",
+      "authors": [
+        "Kai Ren",
+        "Tingting Ni",
+        "Maryam Kamgarpour"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T16:05:46Z",
+      "fetchedAt": "2026-12-07T08:19:20.194487+00:00",
+      "topics": [
+        "reinforcement learning"
+      ],
+      "summary": "We consider reinforcement learning in finite-horizon Markov decision processes under risk constraints. We show that any spectral risk-constrained problem can be conservatively reformulated as a standard constrained Markov decision process on an augmented state.",
+      "url": "http://arxiv.org/abs/2612.07728v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.07728v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-07450v1-5d6ccf0c84",
+      "title": "AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models",
+      "authors": [
+        "Shichao Fan",
+        "Kun Wu",
+        "Zhuo Zhou",
+        "Wenxi Huang",
+        "Ensong Liu",
+        "Xinhua Wang",
+        "Chengshi Shi",
+        "Hongxi Yan"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T13:20:59Z",
+      "fetchedAt": "2026-12-07T08:19:16.799357+00:00",
+      "topics": [
+        "VLA",
+        "benchmark",
+        "foundation models",
+        "reinforcement learning",
+        "robot manipulation"
+      ],
+      "summary": "Vision-language-action (VLA) models provide general-purpose capabilities for robotic manipulation. However, adapting them to downstream sensory configurations does not always benefit from richer inputs: single-view observations can outperform multi-view fusion, while introducing modalities scarce or absent during pretraining, such as tactile sensing, can reduce performance.",
+      "url": "http://arxiv.org/abs/2612.07450v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.07450v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-07435v1-60ebdf4145",
+      "title": "AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction",
+      "authors": [
+        "Yufei Liu",
+        "Xieyuanli Chen",
+        "Zilong Zhang",
+        "Ang Li",
+        "Hainan Pan",
+        "Kaihong Huang",
+        "Zhiwen Zeng",
+        "Yan Xie"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T13:12:28Z",
+      "fetchedAt": "2026-12-07T08:19:20.194617+00:00",
+      "topics": [
+        "dexterous manipulation",
+        "foundation models",
+        "imitation learning",
+        "reinforcement learning",
+        "robot manipulation"
+      ],
+      "summary": "Humanoid robots for general-purpose applications must handle interactions beyond their predefined skills, but acquiring new skills should not require retraining the controller. We present AgentHOI, an agentic framework for humanoid loco-manipulation that integrates an interaction behavior foundation model (BFM) with an agent for skill acquisition and reuse.",
+      "url": "http://arxiv.org/abs/2612.07435v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.07435v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-07222v1-6619592e04",
+      "title": "STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning",
+      "authors": [
+        "Yuanfan Xu",
+        "Zhehao Xu",
+        "Shurui Zheng",
+        "Chendianer Feng",
+        "Jiesen Zhao",
+        "Kunyang Lin",
+        "Feng Gao",
+        "Chao Yu"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T10:21:10Z",
+      "fetchedAt": "2026-12-07T08:19:16.799457+00:00",
+      "topics": [
+        "benchmark",
+        "dexterous manipulation",
+        "foundation models",
+        "imitation learning",
+        "robot manipulation"
+      ],
+      "summary": "Scaling robot learning requires diverse demonstrations with reliable action supervision, yet teleoperation remains costly. Egocentric videos offer a scalable source of experience, but their use requires accurate hand-motion annotations.",
+      "url": "http://arxiv.org/abs/2612.07222v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.07222v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-07211v1-507458a564",
+      "title": "A Reinforcement Learning Scheduling Switching Algorithm for Joint Communication and Control of Teleoperated Industrial Robots",
+      "authors": [
+        "Giacomo Avanzi",
+        "Marco Giordani",
+        "Malte Schellmann",
+        "Josef Eichinger",
+        "Michele Zorzi"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T10:14:53Z",
+      "fetchedAt": "2026-12-07T08:19:20.194843+00:00",
+      "topics": [
+        "reinforcement learning"
+      ],
+      "summary": "Industrial Internet of Things (IIoT) applications in smart factories require Ultra-Reliable Low Latency Communication (URLLC) to support time-critical control processes such as the remote control of Automated Guided Vehicles (AGVs). In this scenario, the performance of the control system strictly depends on the design of the underlying communication network, a paradigm referred to as Joint Communication and...",
+      "url": "http://arxiv.org/abs/2612.07211v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.07211v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-07122v1-2c79e7f6b3",
+      "title": "Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation",
+      "authors": [
+        "Weixing Chen",
+        "Yue Chen",
+        "Tianhao Cai",
+        "Tao Pu",
+        "Yang Liu",
+        "Liang Lin"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T09:15:16Z",
+      "fetchedAt": "2026-12-07T08:19:16.799544+00:00",
+      "topics": [
+        "benchmark",
+        "reinforcement learning",
+        "robot manipulation"
+      ],
+      "summary": "Objects with identical appearances can exhibit different contact dynamics due to hidden mass distributions and friction, making precise manipulation difficult from static RGB observations alone. We propose Active-Probing System Identification (AP-SysID), a modular framework that uses a lightweight MLP with fewer than 60K parameters and separates physical identification from downstream action planning.",
+      "url": "http://arxiv.org/abs/2612.07122v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.07122v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-07080v1-c1f0b9ae9e",
+      "title": "BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies",
+      "authors": [
+        "Zheng Sun",
+        "Ge Wang",
+        "Mingkai Jia",
+        "Ziyue Zhu",
+        "Rui Zhang",
+        "Qiang He",
+        "Zhiqi Xiao",
+        "Yi Zhong"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T08:44:16Z",
+      "fetchedAt": "2026-12-07T08:19:16.799653+00:00",
+      "topics": [
+        "benchmark",
+        "imitation learning",
+        "reinforcement learning",
+        "robot manipulation"
+      ],
+      "summary": "The strongest entries on robot manipulation benchmarks spend their compute at inference, calling a large model at every step. We spend it at development time instead: coding agents write the robot controllers, and we scale per-task effort by forking parallel agent sessions.",
+      "url": "http://arxiv.org/abs/2612.07080v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.07080v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-07033v1-11a7c2f84a",
+      "title": "Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models",
+      "authors": [
+        "Zixuan Huang",
+        "Yanxiang Ma",
+        "Jianyuan Guo",
+        "Jiaqi Liu",
+        "Leyang Wang",
+        "Jiahang Bai",
+        "Ze Chen",
+        "Kaixin Liu"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T08:03:24Z",
+      "fetchedAt": "2026-12-07T08:19:26.825307+00:00",
+      "topics": [
+        "VLA",
+        "foundation models",
+        "imitation learning",
+        "reinforcement learning",
+        "robot manipulation"
+      ],
+      "summary": "Vision-language-action (VLA) models provide a foundation for lightweight online reinforcement learning in fine manipulation. However, reconstructing their hidden features does not guarantee that control-relevant information is preserved, and a lightweight controller must also learn to use the resulting readouts effectively.",
+      "url": "http://arxiv.org/abs/2612.07033v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.07033v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-07009v1-f2f8bbe118",
+      "title": "Being Before Seeing: Persistent Video Worlds on Geometric Scaffolds",
+      "authors": [
+        "Yi-Hua Huang",
+        "Peter Hedman",
+        "Tuotuo Li",
+        "Ziyi Yang",
+        "Jan-Michael Frahm",
+        "Johannes Kopf",
+        "Xiaojuan Qi"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T07:39:30Z",
+      "fetchedAt": "2026-12-07T08:19:33.431072+00:00",
+      "topics": [
+        "embodied AI",
+        "reinforcement learning",
+        "robot manipulation"
+      ],
+      "summary": "Interactive video worlds for self-driving, embodied AI, and entertainment require controllable navigation, persistent appearance, and dynamic environments that respond to actions and simulation. Existing camera-conditioned causal, few-step video models often drift from commanded trajectories, especially during turns, mislocalize memory inferred from generated frames, and render inconsistent revisits.",
+      "url": "http://arxiv.org/abs/2612.07009v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.07009v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-07000v1-f61307ae2a",
+      "title": "From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies",
+      "authors": [
+        "Linghan Chen",
+        "Yudong Gao",
+        "SiYuan Ma",
+        "Wenhan Wu",
+        "Yutian Zhang",
+        "Shangxuan Zhang",
+        "Qi Li",
+        "Quan Shi"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T07:29:44Z",
+      "fetchedAt": "2026-12-07T08:19:26.825411+00:00",
+      "topics": [
+        "VLA",
+        "foundation models"
+      ],
+      "summary": "Mixture-of-experts (MoE) vision-language-action (VLA) policies use input-dependent expert routing to generate robot actions. However, high task success on clean inputs alone does not guarantee the integrity of expert routing and computation when visual triggers are present.",
+      "url": "http://arxiv.org/abs/2612.07000v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.07000v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-06980v1-b1739c4b45",
+      "title": "AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments",
+      "authors": [
+        "Andrew Ting Yan Li",
+        "Zhelin Yang",
+        "Quentin Rouxel",
+        "Fei Chen"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T07:09:20Z",
+      "fetchedAt": "2026-12-07T08:19:20.194995+00:00",
+      "topics": [
+        "foundation models",
+        "reinforcement learning",
+        "robot manipulation"
+      ],
+      "summary": "Training a reinforcement learning (RL) policy for loco-manipulation requires an expert to shape a reward, a slow process even for a single skill. Long-horizon tasks are even harder: the expert must either write a complicated reward or divide the task into sub-tasks, write a reward for each, and keep each new reward from undoing the skills learned before it, and must redo all of it for every new robot.",
+      "url": "http://arxiv.org/abs/2612.06980v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.06980v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-06973v1-dae01b1e72",
+      "title": "SHARP: Surgical Hybrid Asymmetric Residual Policy with Visuomotor Reinforcement Learning",
+      "authors": [
+        "Jin Wu",
+        "Jianshu Hu",
+        "Chonlam Ho",
+        "Lei Song",
+        "Qingbiao Li",
+        "Qi Dou",
+        "Yutong Ban"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T07:01:05Z",
+      "fetchedAt": "2026-12-07T08:19:20.195154+00:00",
+      "topics": [
+        "imitation learning",
+        "reinforcement learning",
+        "robot manipulation"
+      ],
+      "summary": "Surgical manipulation requires precise control under partial observations and limited demonstrations. Imitation learning suffers from compounding errors, while reinforcement learning requires extensive exploration.",
+      "url": "http://arxiv.org/abs/2612.06973v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.06973v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-06941v1-61bbcb02d2",
+      "title": "TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection",
+      "authors": [
+        "Mingxiang Shen",
+        "Tianhao Lyu",
+        "Yutong Fu",
+        "Yuting Chen",
+        "Qingchen Li",
+        "Guanglei Ding",
+        "Jiajia Chen",
+        "Yijia Zhang"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T06:27:24Z",
+      "fetchedAt": "2026-12-07T08:19:16.799775+00:00",
+      "topics": [
+        "VLA",
+        "foundation models",
+        "reinforcement learning",
+        "robot manipulation"
+      ],
+      "summary": "Vision-language-action (VLA) policies enable language-conditioned robotic manipulation, yet may still fail silently during closed-loop execution, where mis-grasps, stagnation, or collisions lead to unpredictable consequences and call for reliable online failure detection. Existing detectors commonly rely on external vision-language models, repeated action sampling, or compact policy-internal representations; the...",
+      "url": "http://arxiv.org/abs/2612.06941v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.06941v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-06923v1-9fc76a95e5",
+      "title": "CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation",
+      "authors": [
+        "Zhixing Zhang",
+        "Yinhuai Wang",
+        "Zixuan Zhuang",
+        "Yansong Zhang",
+        "Qihan Zhao",
+        "Jiayang He",
+        "Koukou Luo",
+        "Ping Tan"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T06:04:29Z",
+      "fetchedAt": "2026-12-07T08:19:20.195284+00:00",
+      "topics": [
+        "dexterous manipulation",
+        "reinforcement learning",
+        "robot manipulation"
+      ],
+      "summary": "Agile whole-body loco-manipulation requires a humanoid robot to use egocentric perception to time contact with objects while maintaining balance. Existing approaches often learn complete pixel-to-action policies through computationally expensive visual reinforcement learning or policy distillation, or compress visual feedback into low-frequency motion commands that may respond slowly during dynamic interactions.",
+      "url": "http://arxiv.org/abs/2612.06923v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.06923v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-06901v1-8fb928faf3",
+      "title": "Clutch: Reasoning by Consequence with Selective Chain-of-Thought for Driving VLAs",
+      "authors": [
+        "Jacob Yeung",
+        "Wenyuan Zhang",
+        "Nadine Chang",
+        "Michael J. Tarr",
+        "Deva Ramanan",
+        "Jose M. Alvarez",
+        "Pichao Wang",
+        "Ke Chen"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T05:39:16Z",
+      "fetchedAt": "2026-12-07T08:19:26.825656+00:00",
+      "topics": [
+        "VLA",
+        "foundation models"
+      ],
+      "summary": "Embodied agents must decide when explicit reasoning improves an action, and then carry out the action the reasoning states. Driving vision-language-action models (VLAs) write their reasoning as a chain of thought (CoT) before they output a trajectory, yet always using CoT yields small gains over never using it and can even degrade driving performance.",
+      "url": "http://arxiv.org/abs/2612.06901v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.06901v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-06860v1-5d63952f31",
+      "title": "SpecMotion: Toward Open-Ended Robot Motion Control",
+      "authors": [
+        "Banghai Zhang",
+        "Borui Xu",
+        "Wenyuan Shao",
+        "Xiaoyu Ma",
+        "Hantao Mei",
+        "Lianyu Hu",
+        "Zhanxi Wang",
+        "Yang Liu"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T04:42:36Z",
+      "fetchedAt": "2026-12-07T08:19:26.825787+00:00",
+      "topics": [
+        "VLA",
+        "benchmark",
+        "foundation models",
+        "reinforcement learning",
+        "robot manipulation"
+      ],
+      "summary": "Open-ended applications involve tasks and scenarios that cannot be exhaustively specified in advance. Robots must therefore autonomously formulate and jointly execute new motion requirements.",
+      "url": "http://arxiv.org/abs/2612.06860v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.06860v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-06850v1-3d0f0f752b",
+      "title": "CoRGI: Collision-Aware VLA Replanning via Adaptive Guidance and Tail-to-Latent Initialization",
+      "authors": [
+        "Jumin Lee",
+        "Taeyeon Kim",
+        "Sebin Lee",
+        "Taegeun Yang",
+        "Youngju Na",
+        "Sung-eui Yoon"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T04:29:14Z",
+      "fetchedAt": "2026-12-07T08:19:26.825870+00:00",
+      "topics": [
+        "VLA",
+        "foundation models",
+        "imitation learning"
+      ],
+      "summary": "Vision-Language-Action (VLA) policies trained on task demonstrations generate action chunks from observations. After partial execution, the remaining actions form a tail reflecting planned future motion, and the VLA replans by generating a new chunk from updated observations.",
+      "url": "http://arxiv.org/abs/2612.06850v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.06850v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-06836v1-fb8bbb343f",
+      "title": "$Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
+      "authors": [
+        "Shuaiyang Xie",
+        "Jingyi Zhang",
+        "Yuxi Wang",
+        "He Guan",
+        "Xiuze Xia",
+        "Mingren Jia",
+        "Junyu Dong"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T04:13:08Z",
+      "fetchedAt": "2026-12-07T08:19:16.799914+00:00",
+      "topics": [
+        "foundation models",
+        "reinforcement learning",
+        "robot manipulation"
+      ],
+      "summary": "World Action Models (WAMs) have demonstrated the effectiveness of future scene prediction for robotic manipulation. However, existing WAMs predict either pixel-level futures or generic latent representations, both of which may contain control-irrelevant information, such as background and illumination changes.",
+      "url": "http://arxiv.org/abs/2612.06836v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.06836v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-06802v1-d9c491551d",
+      "title": "GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models",
+      "authors": [
+        "Zhuolun Zhong",
+        "Yaolin Wang",
+        "Fengyuan Zuo",
+        "Minquan Zhang",
+        "Runchen Lin",
+        "Qixiang Jiang",
+        "Hao Li"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T03:42:44Z",
+      "fetchedAt": "2026-12-07T08:19:26.825972+00:00",
+      "topics": [
+        "VLA",
+        "foundation models",
+        "robot manipulation"
+      ],
+      "summary": "Flow-matching Vision-Language-Action (VLA) models largely address 3D grounding, fast denoising, and execution cadence in isolation: external 3D modules add latency and complicate short post-training, while few-step denoising hits a Vision-Language Model (VLM) prefill bottleneck under fixed horizons. We propose GRACE-VLA, a unified geometric guidance framework in which a single observation-only 20-step forward-...",
+      "url": "http://arxiv.org/abs/2612.06802v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.06802v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-06760v1-4e4b5b4edb",
+      "title": "PUFO: Proximal Utility-Guided Flow Optimization for High-Speed Visual Interception",
+      "authors": [
+        "Zhongkai Chen",
+        "Xiaojia Xiang",
+        "Jiali Liu",
+        "Chao Yan",
+        "Han Zhou",
+        "Jie Jiang"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T03:07:41Z",
+      "fetchedAt": "2026-12-07T08:19:20.195438+00:00",
+      "topics": [
+        "reinforcement learning"
+      ],
+      "summary": "Autonomous high-speed interception with aerial robots is vital for security-critical applications. However, achieving fast and reliable interception with onboard monocular vision remains challenging, as it requires coordinating perception and high-speed control under partial observability and target uncertainty.",
+      "url": "http://arxiv.org/abs/2612.06760v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.06760v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-06747v1-f6867fbe67",
+      "title": "DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation",
+      "authors": [
+        "Haoyue Zhang",
+        "Xuanzhi Feng",
+        "Hanyong Wang",
+        "Ruolan Jiao",
+        "Weiheng Gao",
+        "Yongjiang Liu",
+        "Xiaoyi Pang",
+        "Jingcai Guo"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T02:53:02Z",
+      "fetchedAt": "2026-12-07T08:19:16.800016+00:00",
+      "topics": [
+        "VLA",
+        "foundation models",
+        "robot manipulation"
+      ],
+      "summary": "Long-horizon robotic manipulation often depends on past events that are no longer observable, yet the evidence required to resolve them varies across decisions. Existing memory approaches either compress or preselect interaction history (\\ie, keyframes), potentially discarding details needed later, or repeatedly invoke a costly vision-language model (VLM) planner to search past observations.",
+      "url": "http://arxiv.org/abs/2612.06747v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.06747v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-06735v1-8fe500b739",
+      "title": "World Model Predictive Safety Filtering",
+      "authors": [
+        "Madison Bland",
+        "Albert Lin",
+        "Joseph Bruno",
+        "Somil Bansal",
+        "Jaime Fisac"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-04T02:43:25Z",
+      "fetchedAt": "2026-12-07T08:19:16.800127+00:00",
+      "topics": [
+        "reinforcement learning",
+        "robot manipulation"
+      ],
+      "summary": "Model predictive safety filters certify proposed actions by simulating their potential consequences and intervening to preempt downstream failures. While effective and auditable, they traditionally require access to accurate system models and safety constraints in closed-form or black-box representations.",
+      "url": "http://arxiv.org/abs/2612.06735v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.06735v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-06623v1-715a5fae83",
+      "title": "FAR-1: a robotics-native omni-model",
+      "authors": [
+        "FAR Technical Staff"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-03T23:14:20Z",
+      "fetchedAt": "2026-12-07T08:19:16.800212+00:00",
+      "topics": [
+        "foundation models",
+        "reinforcement learning",
+        "robot manipulation"
+      ],
+      "summary": "We introduce FAR-1, a state-of-the-art foundation model for robotics and physical intelligence. FAR-1 is an autoregressive any-to-any model that natively supports text, images, depth maps, segmentation masks, and robot actions.",
+      "url": "http://arxiv.org/abs/2612.06623v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.06623v1",
+      "summaryStatus": "abstract-derived; needs human verification"
+    },
+    {
+      "id": "arxiv-2612-06487v1-910aec67c7",
+      "title": "Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints",
+      "authors": [
+        "Leon Sievers",
+        "Berthold Bäuml"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "publishedAt": "2026-12-03T20:02:31Z",
+      "fetchedAt": "2026-12-07T08:19:30.050639+00:00",
+      "topics": [
+        "benchmark",
+        "dexterous manipulation",
+        "robot manipulation",
+        "sim-to-real"
+      ],
+      "summary": "Dexterous manipulation with multi-fingered robotic hands depends on the precise control of contact forces. For torque-controlled hands, achieving the necessary reliability and, especially for learning in simulation, successful sim-to-real transfer relies heavily on accurately calibrated torque sensing.",
+      "url": "http://arxiv.org/abs/2612.06487v1",
+      "pdfUrl": "http://arxiv.org/pdf/2612.06487v1",
       "summaryStatus": "abstract-derived; needs human verification"
     },
     {
@@ -34,7 +727,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-03T18:59:04Z",
-      "fetchedAt": "2026-12-06T20:34:46.424685+00:00",
+      "fetchedAt": "2026-12-07T08:19:23.515976+00:00",
       "topics": [
         "dexterous manipulation",
         "imitation learning",
@@ -62,7 +755,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-03T18:57:03Z",
-      "fetchedAt": "2026-12-06T20:34:43.008744+00:00",
+      "fetchedAt": "2026-12-07T08:19:20.195627+00:00",
       "topics": [
         "imitation learning",
         "reinforcement learning"
@@ -88,7 +781,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-03T18:43:37Z",
-      "fetchedAt": "2026-12-06T20:34:46.424806+00:00",
+      "fetchedAt": "2026-12-07T08:19:23.516076+00:00",
       "topics": [
         "VLA",
         "benchmark",
@@ -102,7 +795,7 @@
       "summaryStatus": "abstract-derived; needs human verification"
     },
     {
-      "id": "arxiv-2612-06223v1-170123b2b8",
+      "id": "arxiv-2612-06223v2-1b7d26855e",
       "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
       "authors": [
         "Andy Zeyi Liu",
@@ -117,14 +810,14 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-03T18:29:31Z",
-      "fetchedAt": "2026-12-06T20:34:39.615771+00:00",
+      "fetchedAt": "2026-12-07T08:19:16.800302+00:00",
       "topics": [
         "reinforcement learning",
         "robot manipulation"
       ],
       "summary": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales.",
-      "url": "http://arxiv.org/abs/2612.06223v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.06223v1",
+      "url": "http://arxiv.org/abs/2612.06223v2",
+      "pdfUrl": "http://arxiv.org/pdf/2612.06223v2",
       "summaryStatus": "abstract-derived; needs human verification"
     },
     {
@@ -141,7 +834,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-03T18:17:04Z",
-      "fetchedAt": "2026-12-06T20:34:43.008877+00:00",
+      "fetchedAt": "2026-12-07T08:19:20.195859+00:00",
       "topics": [
         "dexterous manipulation",
         "imitation learning",
@@ -150,60 +843,6 @@
       "summary": "Learning robot dexterity from human hand-object interaction remains a central challenge. Physics-based tracking makes human demonstrations executable, yet most trackers rely on reinforcement learning, whose compute grows with data, while exact simulator gradients vanish or explode at contact.",
       "url": "http://arxiv.org/abs/2612.06199v1",
       "pdfUrl": "http://arxiv.org/pdf/2612.06199v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-06133v1-762d116b9b",
-      "title": "S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models",
-      "authors": [
-        "Jiahang Bai",
-        "Leyang Wang",
-        "Zixuan Huang",
-        "Wenxuan Guo",
-        "Xutao Sun",
-        "Kaixi Ying",
-        "Xiaowen Qin",
-        "Ze Chen"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T17:35:14Z",
-      "fetchedAt": "2026-12-06T20:34:39.615910+00:00",
-      "topics": [
-        "VLA",
-        "foundation models",
-        "reinforcement learning",
-        "robot manipulation"
-      ],
-      "summary": "Memory-augmented Vision-Language-Action (VLA) models hold strong promise for long-horizon robotic manipulation, yet their effectiveness remains limited by dual sparsity: (1) decisive visual cues are fleeting during execution, and (2) most demonstrated actions are predictable from the current view alone, causing standard action fine-tuning to erode historical readout and action reliance. To tackle this dual-...",
-      "url": "http://arxiv.org/abs/2612.06133v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.06133v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-06124v1-347a26d35d",
-      "title": "PlanSimArt: Image-Grounded Structural Planning with a Multimodal Large Language Model for Simulation-Ready Articulated Asset Generation",
-      "authors": [
-        "Xiaoye Wang",
-        "Yang Miao",
-        "Runyi Yang",
-        "Letian Shi",
-        "Deheng Zhang",
-        "Lei Sun",
-        "Luc Van Gool",
-        "Danda Pani Paudel"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T17:31:07Z",
-      "fetchedAt": "2026-12-06T20:34:39.616017+00:00",
-      "topics": [
-        "foundation models",
-        "robot manipulation"
-      ],
-      "summary": "Simulation-ready articulated assets require more than visible surfaces: part decomposition, kinematic structure, and physical properties must all be inferred from a single partial view. We observe that an object's structure can be specified far more coarsely than its geometry, and propose PlanSimArt, which first plans an articulated object and then decodes its geometry under that plan.",
-      "url": "http://arxiv.org/abs/2612.06124v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.06124v1",
       "summaryStatus": "abstract-derived; needs human verification"
     },
     {
@@ -218,7 +857,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-03T17:25:39Z",
-      "fetchedAt": "2026-12-06T20:34:43.008954+00:00",
+      "fetchedAt": "2026-12-07T08:19:20.196082+00:00",
       "topics": [
         "benchmark",
         "imitation learning",
@@ -227,84 +866,6 @@
       "summary": "Robotic characters require believable, stylized locomotion under precise velocity control. Their style is usually defined by animators, who can typically author only a few gait cycles per character, and these often differ in period, phase, and contact timing.",
       "url": "http://arxiv.org/abs/2612.06111v1",
       "pdfUrl": "http://arxiv.org/pdf/2612.06111v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-06076v1-edf90e0267",
-      "title": "Exploration through Splicing",
-      "authors": [
-        "Itay Hazan",
-        "Lior Wolf"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T17:02:40Z",
-      "fetchedAt": "2026-12-06T20:34:49.823028+00:00",
-      "topics": [
-        "VLA",
-        "diffusion",
-        "foundation models",
-        "imitation learning",
-        "reinforcement learning"
-      ],
-      "summary": "Generative robot policies and planners are fit to demonstrations, so sampling them mostly returns paths close to the ones they were shown, even when other valid paths would serve the task better. We propose splicing, a training-free operator that cuts several sampled paths where they meet and joins the pieces into new paths that the model never sampled.",
-      "url": "http://arxiv.org/abs/2612.06076v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.06076v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-06067v1-db9ade3f66",
-      "title": "Scaling Neural Network Verification with Distributed $αβ$-CROWN",
-      "authors": [
-        "Lei Huang",
-        "Yifei Li",
-        "Xuanle Li",
-        "Raghav Chandrasekar",
-        "Robert Bates",
-        "Xiangru Zhong",
-        "Linshu Yang",
-        "Ketan Bhardwaj"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T16:57:15Z",
-      "fetchedAt": "2026-12-06T20:34:49.823121+00:00",
-      "topics": [
-        "VLA",
-        "foundation models"
-      ],
-      "summary": "Neural network verification provides formal guarantees on model behavior, yet hard verification problems still take hours to days because state-of-the-art verifiers cannot make effective use of the many GPUs available today. The core components in neural network verifiers, including bound propagation and branch-and-bound, are challenging for scaling: bound propagation produces linear bounds far larger than the...",
-      "url": "http://arxiv.org/abs/2612.06067v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.06067v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-06043v1-84300f11ed",
-      "title": "DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks",
-      "authors": [
-        "Minghao Liu",
-        "Xueyi Zhang",
-        "Hrishika Bista",
-        "Kai Wang",
-        "Tianyi Wang",
-        "Jielong Cheng",
-        "Lei Li",
-        "Xun Zhao"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T16:43:12Z",
-      "fetchedAt": "2026-12-06T20:34:49.823205+00:00",
-      "topics": [
-        "VLA",
-        "foundation models",
-        "imitation learning",
-        "reinforcement learning",
-        "robot manipulation"
-      ],
-      "summary": "We propose DemoPrior, a one-shot video-to-action approach that learns a vision-language-action (VLA) policy to imitate unseen manipulation tasks from a single demonstration video. Existing approaches either learn adaptation mechanisms whose generalization remains tied to the tasks and variations covered during training, or use a test-time demonstration mainly as a weak conditioning signal or trajectory initialization.",
-      "url": "http://arxiv.org/abs/2612.06043v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.06043v1",
       "summaryStatus": "abstract-derived; needs human verification"
     },
     {
@@ -323,7 +884,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-03T16:30:21Z",
-      "fetchedAt": "2026-12-06T20:34:39.616102+00:00",
+      "fetchedAt": "2026-12-07T08:19:20.196235+00:00",
       "topics": [
         "benchmark",
         "reinforcement learning",
@@ -332,31 +893,6 @@
       "summary": "Robot-use agents (RUAs) have demonstrated strong capabilities in robotic manipulation, yet two major barriers hinder their practical deployment: strong performance often relies on frontier proprietary models, and high inference latency can stretch the completion time of a single task to tens of minutes. As an initial effort toward locally deployable, real-time robot-use agents, we introduce Fast-RUA, an agent...",
       "url": "http://arxiv.org/abs/2612.06021v1",
       "pdfUrl": "http://arxiv.org/pdf/2612.06021v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-06007v1-ac3af8f7ec",
-      "title": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
-      "authors": [
-        "Lin Sha",
-        "Qinghai Miao",
-        "Min Huang",
-        "Wei Ji",
-        "Chaoyang Zhao",
-        "Haiyun Guo",
-        "Jinqiao Wang"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T16:20:39Z",
-      "fetchedAt": "2026-12-06T20:34:49.823290+00:00",
-      "topics": [
-        "VLA",
-        "foundation models"
-      ],
-      "summary": "High-resolution images and multi-view, multi-frame observations impose substantial inference costs on vision-language-action models for autonomous driving. Reducing these costs through visual token compression requires preserving planning-relevant information about traffic participants and drivable space, which involves two coupled decisions: how to select representative tokens and how to assign and aggregate...",
-      "url": "http://arxiv.org/abs/2612.06007v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.06007v1",
       "summaryStatus": "abstract-derived; needs human verification"
     },
     {
@@ -375,7 +911,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-03T15:59:36Z",
-      "fetchedAt": "2026-12-06T20:34:43.009115+00:00",
+      "fetchedAt": "2026-12-07T08:19:20.196442+00:00",
       "topics": [
         "benchmark",
         "diffusion",
@@ -384,114 +920,6 @@
       "summary": "World action models (WAMs) jointly generate future observations and actions, yet individually plausible outputs may not describe the same physical transition. Existing consistency objectives mainly compare predicted transitions with externally specified or executed actions, leaving mismatches within freely generated visual--action pairs without a direct training objective.",
       "url": "http://arxiv.org/abs/2612.05977v1",
       "pdfUrl": "http://arxiv.org/pdf/2612.05977v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-05971v1-eb3fcf0cc9",
-      "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
-      "authors": [
-        "Dongming Wu",
-        "Xilin He",
-        "Yijia Fan",
-        "Hangjian Ye",
-        "Jiaxu Wang",
-        "Ryan Ji",
-        "Shuo Jiang",
-        "Runwei Guan"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T15:56:28Z",
-      "fetchedAt": "2026-12-06T20:34:39.616185+00:00",
-      "topics": [
-        "VLA",
-        "foundation models",
-        "reinforcement learning",
-        "robot manipulation"
-      ],
-      "summary": "Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipulation by leveraging multimodal understanding and predictive modeling, respectively. Nevertheless, both paradigms struggle to jointly reason over task intent, forecast visual outcomes, and output precise actions.",
-      "url": "http://arxiv.org/abs/2612.05971v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.05971v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-05844v1-654cd58a23",
-      "title": "Efficient Online Robotic Reinforcement Learning with Explicit Manifold Alignment",
-      "authors": [
-        "Wenkai Guo",
-        "Peizhi Tang",
-        "Yukun Bai",
-        "Ziming Yan",
-        "Haoyuan Deng",
-        "Guanxing Lu",
-        "Shijie Li",
-        "Ziwei Wang"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T14:50:10Z",
-      "fetchedAt": "2026-12-06T20:34:43.009189+00:00",
-      "topics": [
-        "dexterous manipulation",
-        "imitation learning",
-        "reinforcement learning",
-        "robot manipulation"
-      ],
-      "summary": "Online reinforcement learning (RL) enables robots to continuously improve through real-world interaction, yet achieving high success rates in contact-rich manipulation remains challenging due to sparse binary rewards. Conventional reward-shaping methods rely on hand-designed goal-proximity heuristics and seldom differentiate informative near-success failures from uninformative divergent trials, leading to...",
-      "url": "http://arxiv.org/abs/2612.05844v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.05844v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-05836v1-0b20e3a72d",
-      "title": "Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures",
-      "authors": [
-        "Xing Gao",
-        "Jiantong Chen",
-        "Zihou Zhu",
-        "Yude Zou",
-        "Xinyu Li",
-        "Yifei Yao",
-        "Shuai Wang",
-        "Zhaoyang Lyu"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T14:47:05Z",
-      "fetchedAt": "2026-12-06T20:34:49.823445+00:00",
-      "topics": [
-        "VLA",
-        "benchmark",
-        "foundation models",
-        "imitation learning",
-        "reinforcement learning",
-        "robot manipulation"
-      ],
-      "summary": "Completing a manipulation sequence does not guarantee wet-lab task success: an agent may still spill a reagent, miss a target mass, or overshoot a titration endpoint. We therefore introduce a 20-task dual-arm simulation benchmark, called WET-OP Bench, which couples manipulation with evolving experimental states.",
-      "url": "http://arxiv.org/abs/2612.05836v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.05836v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-05789v1-2cdd47d27f",
-      "title": "Learning Task Completion: Unified Training for VLA and Egocentric Video",
-      "authors": [
-        "Binjie Zhang",
-        "Mike Zheng Shou"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T14:23:46Z",
-      "fetchedAt": "2026-12-06T20:34:49.823511+00:00",
-      "topics": [
-        "VLA",
-        "benchmark",
-        "foundation models",
-        "robot manipulation"
-      ],
-      "summary": "Vision-language-action (VLA) policies and streaming egocentric video models must track task progress when recurring visual scenes correspond to different stages of completion. Under this visual-progress aliasing, robotic policies often grasp again after finishing every subgoal (over-acting) or halt one step short (premature stopping), while online video models miss sequential order errors.",
-      "url": "http://arxiv.org/abs/2612.05789v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.05789v1",
       "summaryStatus": "abstract-derived; needs human verification"
     },
     {
@@ -506,7 +934,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-03T14:08:19Z",
-      "fetchedAt": "2026-12-06T20:34:39.616246+00:00",
+      "fetchedAt": "2026-12-07T08:19:23.516306+00:00",
       "topics": [
         "dexterous manipulation",
         "imitation learning",
@@ -516,93 +944,6 @@
       "summary": "Human-in-the-loop (HIL) reinforcement learning is promising for robotic manipulation, but applying it to dexterous hands remains difficult due to high-dimensional hand control and limited contact-state observability. We propose DexTacHIL-RL, a real-world visuo-tactile HIL-RL framework that represents task-relevant dexterity as progress along a task-specific path of semantic 16-DoF hand configurations.",
       "url": "http://arxiv.org/abs/2612.05756v1",
       "pdfUrl": "http://arxiv.org/pdf/2612.05756v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-05733v1-cb5ca51695",
-      "title": "Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models",
-      "authors": [
-        "Simon Sukup",
-        "Albert Wilcox",
-        "Giuliano Albanese",
-        "Carl Brander",
-        "Isar Meijer",
-        "Reuben Tan",
-        "Marc Pollefeys",
-        "Oier Mees"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T14:01:56Z",
-      "fetchedAt": "2026-12-06T20:34:49.823580+00:00",
-      "topics": [
-        "VLA",
-        "benchmark",
-        "foundation models",
-        "reinforcement learning",
-        "robot manipulation"
-      ],
-      "summary": "Robot chain-of-thought (CoT) reasoning can improve the performance and generalization of Vision-Language-Action (VLA) policies by generating intermediate reasoning before predicting actions. However, embodied CoT policies typically produce long, structured reasoning traces at every control step, substantially increasing inference latency even when many reasoning primitives are not relevant to the current state.",
-      "url": "http://arxiv.org/abs/2612.05733v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.05733v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-05720v1-76fb7e4692",
-      "title": "ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice",
-      "authors": [
-        "Junyu Lu",
-        "Jinwei Liu",
-        "Shichao Weng",
-        "Yuhua Zhou",
-        "Cheng Qian",
-        "Haojie Luo",
-        "Wantong Zhang",
-        "Zhiqiang Wang"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T13:59:16Z",
-      "fetchedAt": "2026-12-06T20:34:49.823649+00:00",
-      "topics": [
-        "VLA",
-        "benchmark",
-        "foundation models",
-        "reinforcement learning",
-        "robot manipulation"
-      ],
-      "summary": "Online reinforcement learning (RL) can improve the diverse manipulation capabilities of pretrained vision-language-action (VLA) models, especially in millimeter-level precision alignment, but directly fine-tuning the full model online is expensive and can erode pretrained competence. RL Token (RLT) sidesteps this cost: it keeps the VLA frozen and learns a small actor-critic over a compact token readout of its...",
-      "url": "http://arxiv.org/abs/2612.05720v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.05720v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-05699v1-99869f1f6b",
-      "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
-      "authors": [
-        "Pengyu Yan",
-        "Yichen Zhu",
-        "Kaixuan Wang",
-        "Zecong Tang",
-        "Shaojia Xing",
-        "Yechi Liu",
-        "Haoran Li",
-        "Lingyi Meng"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T13:43:02Z",
-      "fetchedAt": "2026-12-06T20:34:39.616321+00:00",
-      "topics": [
-        "VLA",
-        "benchmark",
-        "foundation models",
-        "reinforcement learning",
-        "robot manipulation"
-      ],
-      "summary": "Robotic manipulation requires generalization across diverse tasks, objects, and scenes. To develop policies that generalize across these settings, researchers have sought to leverage world priors learned by vision-language models (VLMs) during pretraining, giving rise to the vision-language-action (VLA) paradigm.",
-      "url": "http://arxiv.org/abs/2612.05699v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.05699v1",
       "summaryStatus": "abstract-derived; needs human verification"
     },
     {
@@ -620,7 +961,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-03T13:19:14Z",
-      "fetchedAt": "2026-12-06T20:34:46.425030+00:00",
+      "fetchedAt": "2026-12-07T08:19:23.516415+00:00",
       "topics": [
         "VLA",
         "dexterous manipulation",
@@ -634,220 +975,10 @@
       "summaryStatus": "abstract-derived; needs human verification"
     },
     {
-      "id": "arxiv-2612-05478v1-2e1d81d837",
-      "title": "FSC-PPO: Multi-Agent Reinforcement Learning on ORCA Feasible Velocity Sets for Safe Navigation",
-      "authors": [
-        "Jialin Ying",
-        "Guohua Wu",
-        "Yihuan Liao"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T11:04:27Z",
-      "fetchedAt": "2026-12-06T20:34:43.009364+00:00",
-      "topics": [
-        "reinforcement learning"
-      ],
-      "summary": "In multi-agent systems such as warehouse mobile robots, drone swarms, and autonomous vehicle fleets, agents must avoid collisions and reach their goals cooperatively using only local sensing. However, existing safe reinforcement learning methods either rely on heuristic reward shaping, expected cost constraints, or learned barrier functions whose safety is difficult to verify rigorously, or apply post-hoc...",
-      "url": "http://arxiv.org/abs/2612.05478v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.05478v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-05398v1-8fdc091bb5",
-      "title": "NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation",
-      "authors": [
-        "Yunjie Wang",
-        "Jiahui Yang",
-        "Jinglong Wang",
-        "Jiawei He",
-        "Zhiyang Zhang",
-        "Tingde Liu",
-        "Yanhao Zhang",
-        "Cong Ma"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T10:08:42Z",
-      "fetchedAt": "2026-12-06T20:34:43.009445+00:00",
-      "topics": [
-        "foundation models",
-        "reinforcement learning"
-      ],
-      "summary": "NavBrain-VLN is a vision-language navigation system for continuous indoor environments. It combines Self-Evolving Learning during training with optional Collaborative Inference at decision time.",
-      "url": "http://arxiv.org/abs/2612.05398v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.05398v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-05221v1-803cde423c",
-      "title": "StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation",
-      "authors": [
-        "Mingtong Dai",
-        "Lingbo Liu",
-        "Zhouxia Wang",
-        "Guanqi Peng",
-        "Yongjie Bai",
-        "Zejia Liu",
-        "Feng Yan",
-        "Heng Yang"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T08:23:13Z",
-      "fetchedAt": "2026-12-06T20:34:39.616404+00:00",
-      "topics": [
-        "VLA",
-        "foundation models",
-        "imitation learning",
-        "reinforcement learning",
-        "robot manipulation"
-      ],
-      "summary": "Vision-language-action (VLA) models enable generalist robotic manipulation, yet every action carries a dual cost: invoking a multi-billion-parameter backbone per policy call and consuming physical time per control step. VLAs are commonly adapted via supervised fine-tuning (SFT) followed by reinforcement learning (RL) post-training, yet existing methods fail to couple both stages around trajectory phases: prior...",
-      "url": "http://arxiv.org/abs/2612.05221v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.05221v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-05151v1-36f89ff0a8",
-      "title": "What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control",
-      "authors": [
-        "Junyang Shu",
-        "Yongtao Wang"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T07:27:49Z",
-      "fetchedAt": "2026-12-06T20:34:39.616494+00:00",
-      "topics": [
-        "diffusion",
-        "reinforcement learning",
-        "robot manipulation"
-      ],
-      "summary": "Robotic manipulation often requires acting on information no longer visible in the current observation, such as object-state changes, failed attempts, or completed subtasks. Existing policies approximate this dependence with short histories, fixed action chunks, or retrieved episodes, but do not directly learn a fixed-capacity online state optimized for action prediction.",
-      "url": "http://arxiv.org/abs/2612.05151v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.05151v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-05117v1-44be057464",
-      "title": "FWC-WAM: Learning Action-Relevant Perception from Future World Changes",
-      "authors": [
-        "Xin Jin",
-        "Haisheng Su",
-        "Xin Zhang",
-        "Jingcheng Zhang",
-        "Zhenjie Yang",
-        "Wei Wu",
-        "Fei Hui"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T07:05:04Z",
-      "fetchedAt": "2026-12-06T20:34:39.616568+00:00",
-      "topics": [
-        "reinforcement learning",
-        "robot manipulation"
-      ],
-      "summary": "World Action models jointly learn future dynamics and robot manipulation. However, common coupling strategies-shared features, joint prediction, or conditioning actions on generated futures-do not ensure that the policy grounds its decisions in action-relevant regions of the current observation.",
-      "url": "http://arxiv.org/abs/2612.05117v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.05117v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-05107v1-6a90a7fe4a",
-      "title": "HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation",
-      "authors": [
-        "Haoyuan Hu"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T06:55:53Z",
-      "fetchedAt": "2026-12-06T20:34:39.616628+00:00",
-      "topics": [
-        "dexterous manipulation",
-        "reinforcement learning",
-        "robot manipulation"
-      ],
-      "summary": "When a robot agent reviews its execution history, it may find that its existing skills cannot meet a task requirement. It can import established skills from the web to fill the gap.",
-      "url": "http://arxiv.org/abs/2612.05107v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.05107v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-05098v1-16c5162b4a",
-      "title": "Behavior-aware Hybrid Planning and Control Method for Space Robot-Structure Systems with Vibration Suppression",
-      "authors": [
-        "Le Zhang",
-        "Junhui Liu",
-        "Hanlin Dong",
-        "Zhiqiang Ma",
-        "Panfeng Huang"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T06:49:44Z",
-      "fetchedAt": "2026-12-06T20:34:43.009589+00:00",
-      "topics": [
-        "reinforcement learning"
-      ],
-      "summary": "Large-scale on-orbit assembly tasks present significant challenges for space robot-structure systems (SRSS) due to the inherent strong coupling between rigid manipulator motion and flexible structural dynamics. Conventional decoupled strategies often struggle to reconcile the conflict between agile maneuvering and vibration suppression.",
-      "url": "http://arxiv.org/abs/2612.05098v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.05098v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-05026v1-3b10ddab15",
-      "title": "HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions",
-      "authors": [
-        "Yeongjae Choi",
-        "Woo-han Yun",
-        "Jaeho Shin",
-        "Jaehong Kim",
-        "ByungOk Han"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T05:32:21Z",
-      "fetchedAt": "2026-12-06T20:34:39.616684+00:00",
-      "topics": [
-        "benchmark",
-        "dexterous manipulation",
-        "imitation learning",
-        "reinforcement learning",
-        "robot manipulation"
-      ],
-      "summary": "Natural-language instructions for robot manipulation can vary in behavioral specificity, from specifying only a task goal to additionally describing execution details such as hand choice or handover. This raises two questions: how well does a policy transfer across instruction granularities, and how reliably does it follow specified execution details?.",
-      "url": "http://arxiv.org/abs/2612.05026v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.05026v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-05022v1-0946a39161",
-      "title": "Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning",
-      "authors": [
-        "Hui Yang",
-        "Wei Sun",
-        "Licheng Zhong",
-        "Gim Hee Lee"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-03T05:27:15Z",
-      "fetchedAt": "2026-12-06T20:34:43.009653+00:00",
-      "topics": [
-        "reinforcement learning"
-      ],
-      "summary": "Robotic reinforcement learning often stalls at transitions between intermediate skills, but low task success alone reveals neither where progress breaks down nor how to restore it. This limited feedback makes reward repair difficult to target and assess since higher reward does not necessarily reflect progress toward the intended behavior.",
-      "url": "http://arxiv.org/abs/2612.05022v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.05022v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-04919v1-57fd9ac402",
+      "id": "arxiv-2612-04919v2-69b653bd1d",
       "title": "Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception",
       "authors": [
-        "Seung Hoon Jeong",
+        "Seunghoon Jeong",
         "Eric Minjun Kim",
         "Hansol Ryu",
         "Jeongho Noh",
@@ -856,15 +987,15 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-03T03:41:46Z",
-      "fetchedAt": "2026-12-06T20:34:46.425103+00:00",
+      "fetchedAt": "2026-12-07T08:19:23.516516+00:00",
       "topics": [
         "imitation learning",
         "reinforcement learning",
         "robot manipulation"
       ],
       "summary": "Safe manipulation in cluttered scenes requires robots to retrieve grasped objects while limiting unintended disturbance to surrounding objects that may be in contact with, supporting, or constraining the target. Conventional planners can fail or become overly conservative when the grasped object is already touching nearby objects, while most learning-based policies do not account for disturbance during the...",
-      "url": "http://arxiv.org/abs/2612.04919v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.04919v1",
+      "url": "http://arxiv.org/abs/2612.04919v2",
+      "pdfUrl": "http://arxiv.org/pdf/2612.04919v2",
       "summaryStatus": "abstract-derived; needs human verification"
     },
     {
@@ -883,7 +1014,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-03T02:25:12Z",
-      "fetchedAt": "2026-12-06T20:34:46.425184+00:00",
+      "fetchedAt": "2026-12-07T08:19:23.516627+00:00",
       "topics": [
         "imitation learning"
       ],
@@ -905,7 +1036,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-02T14:50:46Z",
-      "fetchedAt": "2026-12-06T20:34:53.104277+00:00",
+      "fetchedAt": "2026-12-07T08:19:30.050886+00:00",
       "topics": [
         "benchmark",
         "dexterous manipulation",
@@ -929,7 +1060,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-02T11:42:53Z",
-      "fetchedAt": "2026-12-06T20:34:46.425240+00:00",
+      "fetchedAt": "2026-12-07T08:19:23.516716+00:00",
       "topics": [
         "benchmark",
         "dexterous manipulation",
@@ -955,7 +1086,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-02T10:37:29Z",
-      "fetchedAt": "2026-12-06T20:34:56.472735+00:00",
+      "fetchedAt": "2026-12-07T08:19:33.431224+00:00",
       "topics": [
         "embodied AI",
         "reinforcement learning"
@@ -980,7 +1111,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-02T08:15:29Z",
-      "fetchedAt": "2026-12-06T20:34:53.104472+00:00",
+      "fetchedAt": "2026-12-07T08:19:30.051088+00:00",
       "topics": [
         "dexterous manipulation",
         "foundation models",
@@ -1008,7 +1139,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-02T05:07:57Z",
-      "fetchedAt": "2026-12-06T20:34:53.104542+00:00",
+      "fetchedAt": "2026-12-07T08:19:30.051186+00:00",
       "topics": [
         "benchmark",
         "dexterous manipulation",
@@ -1035,7 +1166,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-01T18:58:24Z",
-      "fetchedAt": "2026-12-06T20:34:46.425304+00:00",
+      "fetchedAt": "2026-12-07T08:19:23.516808+00:00",
       "topics": [
         "diffusion",
         "imitation learning",
@@ -1063,7 +1194,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-01T17:56:47Z",
-      "fetchedAt": "2026-12-06T20:34:53.104637+00:00",
+      "fetchedAt": "2026-12-07T08:19:30.051316+00:00",
       "topics": [
         "VLA",
         "benchmark",
@@ -1090,7 +1221,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-01T15:22:02Z",
-      "fetchedAt": "2026-12-06T20:34:46.425386+00:00",
+      "fetchedAt": "2026-12-07T08:19:23.516889+00:00",
       "topics": [
         "benchmark",
         "imitation learning",
@@ -1117,7 +1248,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-01T13:02:49Z",
-      "fetchedAt": "2026-12-06T20:34:46.425456+00:00",
+      "fetchedAt": "2026-12-07T08:19:23.516984+00:00",
       "topics": [
         "imitation learning",
         "robot manipulation",
@@ -1144,7 +1275,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-01T12:27:04Z",
-      "fetchedAt": "2026-12-06T20:34:53.104720+00:00",
+      "fetchedAt": "2026-12-07T08:19:30.051435+00:00",
       "topics": [
         "benchmark",
         "dexterous manipulation",
@@ -1173,7 +1304,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-01T09:44:25Z",
-      "fetchedAt": "2026-12-06T20:34:53.104788+00:00",
+      "fetchedAt": "2026-12-07T08:19:30.051533+00:00",
       "topics": [
         "benchmark",
         "dexterous manipulation",
@@ -1199,7 +1330,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-01T09:43:35Z",
-      "fetchedAt": "2026-12-06T20:34:53.104857+00:00",
+      "fetchedAt": "2026-12-07T08:19:30.051631+00:00",
       "topics": [
         "dexterous manipulation",
         "imitation learning",
@@ -1226,7 +1357,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-01T06:08:48Z",
-      "fetchedAt": "2026-12-06T20:34:53.104930+00:00",
+      "fetchedAt": "2026-12-07T08:19:30.051744+00:00",
       "topics": [
         "benchmark",
         "dexterous manipulation",
@@ -1248,7 +1379,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-12-01T05:07:48Z",
-      "fetchedAt": "2026-12-06T20:34:53.104997+00:00",
+      "fetchedAt": "2026-12-07T08:19:30.051837+00:00",
       "topics": [
         "dexterous manipulation",
         "reinforcement learning",
@@ -1257,57 +1388,6 @@
       "summary": "Robustness to slip, load changes and actuator faults in dexterous manipulation is usually bought inside the policy: by randomizing over disturbances during training, or by squeezing harder. We argue that it belongs below the policy, in a reflex layer whose authority is explicitly bounded, and that it is cheaper there.",
       "url": "http://arxiv.org/abs/2612.00981v1",
       "pdfUrl": "http://arxiv.org/pdf/2612.00981v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-00916v1-9dac1c9ce5",
-      "title": "DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation",
-      "authors": [
-        "Yuheng Zhao",
-        "Jianshu Hu",
-        "Zhiyuan Guan",
-        "Shujia Li",
-        "Yutong Ban"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-01T04:21:58Z",
-      "fetchedAt": "2026-12-06T20:34:53.105074+00:00",
-      "topics": [
-        "dexterous manipulation",
-        "reinforcement learning",
-        "robot manipulation"
-      ],
-      "summary": "Latent world models have manifested great potential in enhancing policies' performance on various kinds of gripper-based manipulation tasks with world dynamic priors gained through pretraining over colossal egocentric data, but extending their success to dexterous manipulation tasks remains challenging because the coarse-grained nature of latent feature representations makes it difficult to fully model the fine...",
-      "url": "http://arxiv.org/abs/2612.00916v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.00916v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2612-00805v1-f1b66cef81",
-      "title": "CoIntent: A Mixture of Intent-Skill Experts for Vision-Language Robotic Manipulation",
-      "authors": [
-        "Min-Jae Kim",
-        "ChangJu Lee",
-        "Seongmin Kim",
-        "Jinuk Jeong",
-        "Jaeyoung Han",
-        "Won-Suk Kim"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-12-01T03:00:00Z",
-      "fetchedAt": "2026-12-06T20:34:46.425526+00:00",
-      "topics": [
-        "VLA",
-        "foundation models",
-        "imitation learning",
-        "reinforcement learning",
-        "robot manipulation"
-      ],
-      "summary": "Many real-world manipulation tasks require a robot to satisfy several control objectives at once, and their relative importance changes as the task progresses. Hierarchical policies that execute one stage-wise skill at a time fix this balance inside each skill, so every new combination of objectives requires new demonstrations.",
-      "url": "http://arxiv.org/abs/2612.00805v1",
-      "pdfUrl": "http://arxiv.org/pdf/2612.00805v1",
       "summaryStatus": "abstract-derived; needs human verification"
     },
     {
@@ -1326,7 +1406,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-11-27T16:22:29Z",
-      "fetchedAt": "2026-12-06T20:34:56.472867+00:00",
+      "fetchedAt": "2026-12-07T08:19:33.431329+00:00",
       "topics": [
         "embodied AI",
         "imitation learning",
@@ -1353,7 +1433,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-11-27T14:18:47Z",
-      "fetchedAt": "2026-12-06T20:34:56.472953+00:00",
+      "fetchedAt": "2026-12-07T08:19:33.431438+00:00",
       "topics": [
         "VLA",
         "benchmark",
@@ -1376,7 +1456,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-11-26T16:14:31Z",
-      "fetchedAt": "2026-12-06T20:34:56.473051+00:00",
+      "fetchedAt": "2026-12-07T08:19:33.431562+00:00",
       "topics": [
         "VLA",
         "embodied AI",
@@ -1400,7 +1480,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-11-25T04:26:52Z",
-      "fetchedAt": "2026-12-06T20:34:56.473135+00:00",
+      "fetchedAt": "2026-12-07T08:19:33.431673+00:00",
       "topics": [
         "embodied AI",
         "reinforcement learning"
@@ -1426,7 +1506,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-11-24T17:32:00Z",
-      "fetchedAt": "2026-12-06T20:34:56.473221+00:00",
+      "fetchedAt": "2026-12-07T08:19:33.431807+00:00",
       "topics": [
         "VLA",
         "benchmark",
@@ -1451,7 +1531,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-11-23T16:44:19Z",
-      "fetchedAt": "2026-12-06T20:34:56.473295+00:00",
+      "fetchedAt": "2026-12-07T08:19:33.431905+00:00",
       "topics": [
         "VLA",
         "benchmark",
@@ -1478,7 +1558,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-11-20T19:43:40Z",
-      "fetchedAt": "2026-12-06T20:34:56.473383+00:00",
+      "fetchedAt": "2026-12-07T08:19:33.431991+00:00",
       "topics": [
         "VLA",
         "dexterous manipulation",
@@ -1502,7 +1582,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-11-19T17:53:30Z",
-      "fetchedAt": "2026-12-06T20:34:56.473464+00:00",
+      "fetchedAt": "2026-12-07T08:19:33.432099+00:00",
       "topics": [
         "embodied AI",
         "imitation learning",
@@ -1525,7 +1605,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-11-19T12:55:12Z",
-      "fetchedAt": "2026-12-06T20:34:56.473533+00:00",
+      "fetchedAt": "2026-12-07T08:19:33.432191+00:00",
       "topics": [
         "embodied AI",
         "robot manipulation"
@@ -1549,7 +1629,7 @@
       "year": 2026,
       "venue": "arXiv",
       "publishedAt": "2026-11-17T16:58:30Z",
-      "fetchedAt": "2026-12-06T20:34:56.473612+00:00",
+      "fetchedAt": "2026-12-07T08:19:33.432276+00:00",
       "topics": [
         "VLA",
         "benchmark",
@@ -1560,30 +1640,6 @@
       "summary": "Household robots often need to operate appliances, and smart appliances offer both control panels and device APIs. Existing embodied AI simulation environments, however, model appliances solely as physical objects.",
       "url": "http://arxiv.org/abs/2611.23070v1",
       "pdfUrl": "http://arxiv.org/pdf/2611.23070v1",
-      "summaryStatus": "abstract-derived; needs human verification"
-    },
-    {
-      "id": "arxiv-2611-22761v1-a80417ff30",
-      "title": "Network-Exposed Configuration Attacks on LLM-Controlled Social Robots",
-      "authors": [
-        "Stanley Akingbola",
-        "Ugbede Ibrahim",
-        "Yan Lin Aung",
-        "Quang Dan Le",
-        "Hong Qing Yu"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "publishedAt": "2026-11-17T13:27:57Z",
-      "fetchedAt": "2026-12-06T20:34:56.473678+00:00",
-      "topics": [
-        "embodied AI",
-        "foundation models",
-        "robot manipulation"
-      ],
-      "summary": "Large language models (LLMs) in embodied robots create security dependencies beyond inference. We investigate a network-exposed configuration attack on the Pollen Robotics Reachy Mini Lite, allowing an unauthenticated attacker to replace personality settings and the cloud LLM's system prompt through a management interface, without adversarial conversational input.",
-      "url": "http://arxiv.org/abs/2611.22761v1",
-      "pdfUrl": "http://arxiv.org/pdf/2611.22761v1",
       "summaryStatus": "abstract-derived; needs human verification"
     }
   ]
